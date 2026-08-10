@@ -1,0 +1,9 @@
+0
+documents
+documents\Goat3Temp
+documents\Goat3Temp\tree.txt
+
+Line one commands: 0=No Action | 1=Create Tree | 2=Send File | 3=Download BabyKevin.webp
+Line 2: Directory on target computer
+Line 3: Directory on your computer
+Line 4: File on target computer
